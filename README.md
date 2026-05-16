@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SauceDemo Automation Project
 
 Tools Used:
@@ -15,3 +16,6 @@ How To Run:
 1. Open project in Eclipse
 2. Update Maven Project
 3. Run test classes as Java Application
+=======
+# SauceDemoAutomation
+>>>>>>> 8692dbece74e14d0fec64dfe1346d61fd34a0628
